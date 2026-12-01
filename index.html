@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tahira | Rajshahi Cantonment Public School and College</title>
+  <meta name="description" content="Tahira's student profile — Rajshahi Cantonment Public School and College.">
+  <style>
+    :root{
+      --bg:#f7f4ee; --ink:#18221d; --muted:#66706a; --accent:#315b47;
+      --card:#fffdf9; --line:#dfe2db; --soft:#e9eee7;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      background:var(--bg); color:var(--ink); line-height:1.65;
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1080px,92%);margin:auto}
+    nav{
+      position:sticky;top:0;z-index:10;background:rgba(247,244,238,.88);
+      backdrop-filter:blur(12px);border-bottom:1px solid rgba(223,226,219,.8)
+    }
+    .navin{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:800;letter-spacing:.02em}
+    .navlinks{display:flex;gap:26px;font-size:.92rem;color:var(--muted)}
+    .navlinks a:hover{color:var(--accent)}
+    .hero{min-height:82vh;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;padding:78px 0 70px}
+    .eyebrow{display:inline-block;padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:#fffaf2}
+    h1{font-size:clamp(3.2rem,8vw,6.5rem);line-height:.92;letter-spacing:-.065em;margin:22px 0}
+    .hero p{max-width:620px;color:var(--muted);font-size:1.08rem}
+    .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+    .fact{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:.9rem}
+    .photo-card{position:relative}
+    .photo{
+      aspect-ratio:4/5;border-radius:30px;background:
+        linear-gradient(145deg,#dce6dc,#f0e9dc 55%,#d5ded6);
+      border:1px solid var(--line);display:flex;align-items:center;justify-content:center;
+      overflow:hidden;box-shadow:0 24px 70px rgba(30,45,36,.10);
+    }
+    .photo img{width:100%;height:100%;object-fit:cover;display:none}
+    .placeholder{text-align:center;padding:30px;color:#526159}
+    .placeholder strong{display:block;font-size:3rem;color:var(--accent);margin-bottom:10px}
+    .photo-note{font-size:.78rem;color:var(--muted);margin-top:12px;text-align:center}
+    section{padding:88px 0;border-top:1px solid var(--line)}
+    .section-head{display:grid;grid-template-columns:.6fr 1.4fr;gap:30px;margin-bottom:42px}
+    .kicker{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);font-weight:700}
+    h2{font-size:clamp(2rem,5vw,3.5rem);letter-spacing:-.04em;line-height:1}
+    .story{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;min-height:190px}
+    .card small{color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+    .card h3{font-size:1.25rem;margin:12px 0 8px}
+    .card p{color:var(--muted)}
+    .highlight{background:var(--accent);color:#fff;padding:38px;border-radius:28px;margin-top:18px}
+    .highlight p{font-size:clamp(1.25rem,3vw,2rem);line-height:1.35}
+    footer{padding:38px 0 55px;color:var(--muted);font-size:.9rem}
+    .footerin{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){
+      .navlinks{display:none}
+      .hero{grid-template-columns:1fr;padding-top:52px}
+      .section-head,.story{grid-template-columns:1fr}
+      h1{font-size:4rem}
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <div class="wrap navin">
+    <div class="brand">Tahira.</div>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#school">School Life</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <section class="hero wrap" style="border-top:0">
+    <div>
+      <span class="eyebrow">My Student Story</span>
+      <h1>Hi, I’m<br>Tahira.</h1>
+      <p>
+        A student of <strong>Rajshahi Cantonment Public School and College</strong>,
+        learning, growing, and building the next chapter of my journey.
+      </p>
+      <div class="facts">
+        <span class="fact">Roll 134</span>
+        <span class="fact">Ex — Palsha High School</span>
+        <span class="fact">Rajshahi, Bangladesh</span>
+      </div>
+    </div>
+
+    <div class="photo-card">
+      <div class="photo">
+        <!-- Replace photo.jpg with your own photo file -->
+        <img id="profilePhoto" src="photo.jpg" alt="Tahira's photo">
+        <div class="placeholder" id="placeholder">
+          <strong>T</strong>
+          <div>Your photo goes here</div>
+          <small>Save your photo as <b>photo.jpg</b> beside this HTML file.</small>
+        </div>
+      </div>
+      <div class="photo-note">Personal profile · Tahira · Roll 134</div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">About me</div>
+        <div>
+          <h2>A new chapter, with big dreams.</h2>
+        </div>
+      </div>
+      <div class="story">
+        <article class="card">
+          <small>Before</small>
+          <h3>Palsha High School</h3>
+          <p>My earlier school journey gave me the foundation, memories, and lessons that I carry forward.</p>
+        </article>
+        <article class="card">
+          <small>Now</small>
+          <h3>Rajshahi Cantonment Public School and College</h3>
+          <p>Roll 134 — continuing to learn, discover new possibilities, and make meaningful memories.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">My journey</div>
+        <div><h2>What makes student life special?</h2></div>
+      </div>
+      <div class="story">
+        <article class="card">
+          <small>01 · Learning</small>
+          <h3>Growing every day</h3>
+          <p>Every class, assignment, challenge, and new idea is another step toward becoming a better version of myself.</p>
+        </article>
+        <article class="card">
+          <small>02 · Friendship</small>
+          <h3>People & memories</h3>
+          <p>School is also about friendships, shared laughter, teamwork, and moments that stay with us.</p>
+        </article>
+        <article class="card">
+          <small>03 · Discipline</small>
+          <h3>Building good habits</h3>
+          <p>Discipline, punctuality, responsibility, and consistency help turn small efforts into bigger achievements.</p>
+        </article>
+        <article class="card">
+          <small>04 · Dreams</small>
+          <h3>Looking ahead</h3>
+          <p>I’m learning today so I can create more opportunities for myself tomorrow.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="school">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">In my own words</div>
+        <div><h2>My school story.</h2></div>
+      </div>
+      <div class="highlight">
+        <p>“School is more than classrooms and exams; it is where we learn, grow, make memories, and start shaping our dreams.”</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footerin">
+    <span>© 2026 Tahira</span>
+    <span>Roll 134 · Rajshahi Cantonment Public School and College</span>
+  </div>
+</footer>
+
+<script>
+  const img = document.getElementById('profilePhoto');
+  const placeholder = document.getElementById('placeholder');
+  img.addEventListener('load', () => {
+    img.style.display = 'block';
+    placeholder.style.display = 'none';
+  });
+  img.addEventListener('error', () => {
+    img.style.display = 'none';
+    placeholder.style.display = 'block';
+  });
+</script>
+</body>
+</html>
